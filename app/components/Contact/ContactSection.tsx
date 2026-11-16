@@ -17,13 +17,13 @@ declare global {
 }
 const ContactSection: React.FC = () => {
   const phoneNumberDisplay = "772-607-0620";
-  const phoneNumberLink = "tel:7726070620";
+  const phoneNumberLink = "tel:+17726070620";
 
   // The GFN-related useEffect hook has been removed.
 
   const handlePhoneClick = () => {
     console.log(
-      "Phone number clicked. Pushing 'phone_call_click' event to DataLayer."
+      "Phone number clicked. Pushing 'phone_call_click' event to DataLayer.",
     );
     // Uses the globally declared window.dataLayer (resolved by global.d.ts)
     if (typeof window !== "undefined" && window.dataLayer) {
