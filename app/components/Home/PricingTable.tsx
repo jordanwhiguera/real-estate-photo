@@ -36,7 +36,7 @@ const PricingTable: React.FC = () => {
     "Virtual Twilight - $20 per photo",
     "Virtual Staging - $25 per photo",
     "Property Website - $25",
-    "Real Twilight Photos - $250",
+    "Real Twilight Photos - $200",
   ];
   const photosOnlyPricing = [
     "Up to 2,500 SQFT - $150",
